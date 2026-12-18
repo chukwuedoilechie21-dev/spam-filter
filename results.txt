@@ -1,0 +1,33 @@
+Messages: 5169 (653 spam). Train: 4135, test: 1034
+
+=== Naive Bayes ===
+Accuracy: 0.9836
+              precision    recall  f1-score   support
+
+         ham     0.9847    0.9967    0.9906       903
+        spam     0.9750    0.8931    0.9323       131
+
+    accuracy                         0.9836      1034
+   macro avg     0.9798    0.9449    0.9615      1034
+weighted avg     0.9835    0.9836    0.9832      1034
+
+Confusion matrix [rows=true ham/spam, cols=predicted ham/spam]:
+[[900   3]
+ [ 14 117]] 
+
+=== Logistic Regression ===
+Accuracy: 0.9739
+              precision    recall  f1-score   support
+
+         ham     0.9834    0.9867    0.9851       903
+        spam     0.9062    0.8855    0.8958       131
+
+    accuracy                         0.9739      1034
+   macro avg     0.9448    0.9361    0.9404      1034
+weighted avg     0.9737    0.9739    0.9738      1034
+
+Confusion matrix [rows=true ham/spam, cols=predicted ham/spam]:
+[[891  12]
+ [ 15 116]] 
+
+Saved best model (Naive Bayes, test accuracy 0.9836) to spam_model.joblib
